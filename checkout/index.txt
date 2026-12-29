@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/vortex-gaming/_next/static/chunks/0or57hy1e7p24.js"
+3:"/vortex-gaming/_next/static/chunks/3uqr7nexu9dvg.js"
+4:I[91415,["$2","$3"],"Providers"]
+5:I[45678,["$2","$3"],"Navbar"]
+6:I[39756,["$2","$3"],"default"]
+7:I[37457,["$2","$3"],"default"]
+8:I[22016,["$2","$3"],""]
+9:I[13642,["$2","$3"],"Footer"]
+a:I[18016,["$2","$3"],"CartDrawer"]
+e:"/vortex-gaming/_next/static/chunks/3rmt_eta0q8_0.js"
+f:I[61626,["$2","$3","$e"],"CheckoutClient"]
+10:I[97367,["$2","$3"],"OutletBoundary"]
+11:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2","$3"],"$13"]
+16:"MetadataBoundary"
+17:I[97367,["$2","$3"],"$16"]
+19:I[68027,["$2","$3"],"default",1]
+:HL["/vortex-gaming/_next/static/chunks/2c8qzhynye3lf.css","style"]
+:HC["/",""]
+c:X
+d:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Lf",null,{}],[["$","script","script-0",{"src":"/vortex-gaming/_next/static/chunks/3rmt_eta0q8_0.js","async":true,"nonce":"$undefined"}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":false,"v":null}}]]
+b:[["children",{"s":"checkout","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qd"}]]
+0:{"P":null,"c":["","checkout",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/vortex-gaming/_next/static/chunks/2c8qzhynye3lf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/vortex-gaming/_next/static/chunks/0or57hy1e7p24.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/vortex-gaming/_next/static/chunks/3uqr7nexu9dvg.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"fa","dir":"rtl","data-theme":"dark","data-accent":"green","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem('vortex-theme')||'dark';var a=localStorage.getItem('vortex-accent')||'green';var d=document.documentElement;d.dataset.theme=t;d.dataset.accent=a;}catch(e){document.documentElement.dataset.theme='dark';document.documentElement.dataset.accent='green';}})();"}}]}],["$","body",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","main",null,{"className":"min-h-screen","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"min-h-[85vh] grid place-items-center px-5 pt-24 relative overflow-hidden","children":[["$","div",null,{"className":"anim-orb absolute w-96 h-96 rounded-full bg-acc/10 blur-[120px] top-0 start-1/4"}],["$","div",null,{"className":"relative text-center","children":[["$","div",null,{"className":"font-en font-extrabold text-[6rem] md:text-[9rem] leading-none grad-text tracking-widest","children":"404"}],["$","h1",null,{"className":"mt-4 text-2xl md:text-3xl font-extrabold","children":["این صفحه هنوز ",["$","span",null,{"className":"grad-text","children":"ریلیز نشده!"}]]}],["$","p",null,{"className":"mt-4 text-dim leading-8 max-w-md mx-auto","children":"دنبال چیزی بودی که در نسخهٔ فعلی ورتکس وجود ندارد. شاید در DLCهای بعدی اضافه شود!"}],["$","div",null,{"className":"mt-8 flex flex-wrap justify-center gap-4","children":[["$","$L8",null,{"href":"/","className":"btn-acc","children":"بازگشت به خانه"}],["$","$L8",null,{"href":"/store","className":"btn-ghost","children":"رفتن به فروشگاه"}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L9",null,{}],["$","$La",null,{}]]}]}]]}]]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":"$L15"}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[["$","link","0",{"rel":"stylesheet","href":"/vortex-gaming/_next/static/chunks/2c8qzhynye3lf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"myQQhhEB3W-0crUr4m_OK"}
+c:C
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#06070d"}]]
+1a:I[27201,["$2","$3"],"IconMark"]
+12:null
+18:[["$","title","0",{"children":"تسویه حساب | VORTEX GAMING"}],["$","meta","1",{"name":"description","content":"تسویه حساب و پرداخت امن سفارش در فروشگاه ورتکس گیمینگ"}],["$","meta","2",{"name":"author","content":"Amir Ali Mohammadi"}],["$","meta","3",{"name":"keywords","content":"بازی کامپیوتر,Xbox,گیمینگ,فروشگاه بازی,ورتکس,Vortex Gaming,بازی ایرانی"}],["$","meta","4",{"property":"og:title","content":"VORTEX GAMING | وارد ورتکس شو"}],["$","meta","5",{"property":"og:description","content":"استودیوی بازی‌سازی ایرانی و فروشگاه رسمی بازی، کنسول Xbox و اکسسوری گیمینگ"}],["$","meta","6",{"property":"og:site_name","content":"VORTEX GAMING"}],["$","meta","7",{"property":"og:locale","content":"fa_IR"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"VORTEX GAMING | وارد ورتکس شو"}],["$","meta","11",{"name":"twitter:description","content":"استودیوی بازی‌سازی ایرانی و فروشگاه رسمی بازی، کنسول Xbox و اکسسوری گیمینگ"}],["$","link","12",{"rel":"icon","href":"/vortex-gaming/icon.svg?icon.3ko9bpc-q-syg.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","13",{}]]
